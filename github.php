@@ -1,3 +1,3 @@
 <?php
-echo"ini file dari github";
+echo"ini file dari github dan berubah lagi";
 ?>
