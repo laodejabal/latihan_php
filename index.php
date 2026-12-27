@@ -1,3 +1,6 @@
 <?php
-echo"ubah file ini";
-?>
+
+$namaHeroML = "Zhask";
+$damage = 100;
+
+echo "Nama Hero Gue: ".$namaHeroML." Damage: ". $damage;
