@@ -1,3 +1,3 @@
 <?php
-echo"file ini diperbarui lagi dan lagi";
+echo"ubah file ini";
 ?>
